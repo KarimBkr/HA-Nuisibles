@@ -3,7 +3,7 @@ import fs from "node:fs";
 import { footerColumns, legalNav, mainNav, pricesNav, servicesNav } from "@/config/navigation";
 
 // New routes built by later milestones; every other link must be an imported old page or post.
-const NEW_ROUTES = ["/rendez-vous/", "/nos-services/", "/zones-d-intervention/", "/conseils-nuisibles/", "/contact/", "/tarifs/", "/a-propos/", "/garanties/", "/avis/"];
+const NEW_ROUTES = ["/rendez-vous/", "/nos-services/", "/zones-d-intervention/", "/conseils-nuisibles/", "/contact/", "/tarifs/", "/a-propos/", "/garanties/", "/avis/", "/nuisibles/", "/professionnels/"];
 
 describe("navigation", () => {
   const links = [...mainNav, ...servicesNav, ...pricesNav, ...legalNav, ...footerColumns.flatMap((c) => c.links)];
@@ -18,6 +18,7 @@ describe("navigation", () => {
     expect(servicesNav).toHaveLength(8);
     expect(mainNav.map((l) => l.label)).toEqual(["Tarifs", "Conseils", "Contact"]);
     expect(footerColumns.map((c) => c.title)).toEqual(["Services", "Tarifs"]);
-    expect(footerColumns[0].links.some((l) => l.href === "/zones-d-intervention/")).toBe(true);
+    for (const hub of ["/nuisibles/", "/professionnels/", "/zones-d-intervention/"]) expect(footerColumns[0].links.some((l) => l.href === hub), hub).toBe(true); // M83
+    expect(legalNav.some((l) => l.href === "/avis/")).toBe(true);
   });
 });

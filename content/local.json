@@ -88,14 +88,16 @@
     "answer": "Rats, cafards, punaises de lit ou nid de guêpes à Bron : HA Nuisibles vient de Villeurbanne, à 4 km, sous 24h avec un devis gratuit.",
     "neighbour": "deratisation-desinsectisation-venissieux",
     "cases": [
-      {"place": "Bron", "title": "Nid de frelons asiatiques en haut d'un arbre", "text": "Nid repéré à plus de 8 m : perche longue, combinaison renforcée, zone sécurisée ; nid neutralisé et retiré. Devis sur mesure selon l'accessibilité."}
+      {"place": "Bron", "title": "Nid de frelons asiatiques en haut d'un arbre", "text": "Nid repéré à plus de 8 m : perche longue, combinaison renforcée, zone sécurisée ; nid neutralisé et retiré. Devis sur mesure selon l'accessibilité."},
+      {"place": "Bron", "title": "Nid caché dans le faux plafond d'une école", "text": "Nid de guêpes ou de frelons hors de vue, dans un faux plafond : intervention sur devis."}
     ]
   },
   "deratisation-desinsectisation-caluire-et-cuire": {
     "answer": "Guêpes, rats ou insectes à Caluire-et-Cuire : HA Nuisibles intervient sous 24h, maisons comme copropriétés, avec un devis gratuit.",
     "neighbour": "deratisation-lyon-2",
     "cases": [
-      {"place": "Caluire-et-Cuire", "title": "Nid de guêpes sous un abri de jardin", "text": "Nid entre deux planches : traitement ciblé, retrait du nid, conseils anti-récidive. 110 € + déplacement 70 €."}
+      {"place": "Caluire-et-Cuire", "title": "Nid de guêpes sous un abri de jardin", "text": "Nid entre deux planches : traitement ciblé, retrait du nid, conseils anti-récidive. 110 € + déplacement 70 €."},
+      {"place": "Caluire-et-Cuire", "title": "Petit nid de guêpes dans un barbecue", "text": "Petit nid installé dans un barbecue : destruction à 110 € + déplacement 70 €."}
     ]
   },
   "deratisation-desinsectisation-venissieux": {

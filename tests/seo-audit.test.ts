@@ -305,6 +305,14 @@ for (const i of inventory as { path: string; redirect?: string }[]) {
 for (const r of vercelRedirects) if (!redirected.has(r.source.replace(/\/?$/, "/"))) errors.push(`vercel.json: redirect ${r.source} not in url-inventory.json`);
 for (const p of pages) for (const m of p.html.matchAll(/href="(\/[^"#?]*)/g)) if (redirected.has(m[1])) errors.push(`${p.url}: links redirected ${m[1]}`);
 
+// M83: Villeurbanne pages link the comparison page; home reaches the 4 hubs; town pages without town facts are noindex (D-M83).
+const pageHtml = (u: string) => pages.find((p) => p.url === u)?.html ?? "";
+for (const u of ["/choisir-deratiseur-villeurbanne/", "/rats-villeurbanne-deratisation-intervention-24h/", "/deratisation-villeurbanne/"])
+  if (!pageHtml(u).includes('href="/meilleure-deratisation-villeurbanne/"')) errors.push(`${u}: no link to /meilleure-deratisation-villeurbanne/`);
+for (const hub of ["/nuisibles/", "/professionnels/", "/avis/", "/zones-d-intervention/"]) if (!pageHtml("/").includes(`href="${hub}"`)) errors.push(`home: no link to ${hub}`);
+for (const [town, index] of Object.entries({ bron: true, "caluire-et-cuire": true, venissieux: false, "vaulx-en-velin": false, "decines-charpieu": false }))
+  if (/name="robots" content="noindex/.test(pageHtml(`/deratisation-desinsectisation-${town}/`)) === index) errors.push(`town ${town}: expected ${index ? "indexable" : "noindex"}`);
+
 // M78 query map (.athanor/docs/SEO_MAP.md, workshop file: skipped when absent): one target per query, live rows = keywords.json.
 const MAP = path.join(process.cwd(), ".athanor/docs/SEO_MAP.md");
 const mapRows = fs.existsSync(MAP)

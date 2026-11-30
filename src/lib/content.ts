@@ -21,6 +21,7 @@ export type Entry = {
   kind: string;
   service?: ServiceKey;
   city?: string;
+  noindex?: boolean; // D-M83: town page without town-specific facts, kept for visitors, out of search and the sitemap
   image?: string;
   date?: string;
   modified?: string;

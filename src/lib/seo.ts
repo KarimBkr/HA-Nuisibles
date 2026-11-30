@@ -24,7 +24,7 @@ export function pageMetadata({ title, description, path, image, noindex }: { tit
 }
 
 export const entryMetadata = (e: Entry, path = e.slug ? `/${e.slug}/` : "/") =>
-  pageMetadata({ title: e.title, description: e.description, path, image: e.image });
+  pageMetadata({ title: e.title, description: e.description, path, image: e.image, noindex: e.noindex });
 
 const BUSINESS_ID = absUrl("/#entreprise");
 const ORG_ID = absUrl("/#organisation");

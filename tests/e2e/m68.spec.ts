@@ -4,7 +4,7 @@ import { PEST_PAGES, pestRows } from "../../src/config/pests";
 // M68–M69: pests hub + every pest page (signs, risks, method, grid price, booking, FAQ, service/city/article links that resolve).
 test("m68: pests hub and pest pages", async ({ page }) => {
   await page.goto("/nos-services/");
-  await expect(page.locator('a[href="/nuisibles/"]')).toHaveCount(1);
+  await expect(page.locator('main a[href="/nuisibles/"]')).toHaveCount(1);
   await page.goto("/nuisibles/");
   for (const p of PEST_PAGES) await expect(page.locator(`[data-pest-hub] a[href="/nuisibles/${p.slug}/"]`)).toHaveCount(1);
   for (const p of PEST_PAGES) {

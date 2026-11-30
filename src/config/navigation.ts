@@ -35,7 +35,12 @@ export const pricesNav: NavLink[] = [
 export const footerColumns: { title: string; links: NavLink[] }[] = [
   {
     title: "Services",
-    links: [...servicesNav, { label: "Zones d'intervention", href: "/zones-d-intervention/" }],
+    links: [
+      ...servicesNav,
+      { label: "Types de nuisibles", href: "/nuisibles/" },
+      { label: "Professionnels", href: "/professionnels/" },
+      { label: "Zones d'intervention", href: "/zones-d-intervention/" },
+    ],
   },
   { title: "Tarifs", links: [{ label: "Tous nos tarifs", href: PRICES_HREF }, ...pricesNav] },
 ];

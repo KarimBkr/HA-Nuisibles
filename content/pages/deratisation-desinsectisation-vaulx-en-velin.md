@@ -1,4 +1,5 @@
 ---
+noindex: true
 slug: "deratisation-desinsectisation-vaulx-en-velin"
 title: "Dératisation Vaulx-en-Velin : rats, souris, cafards sous 24h"
 description: "Dératisation et désinsectisation à Vaulx-en-Velin (69120) : rats, souris, cafards, punaises de lit, moustiques. Équipe voisine de Villeurbanne, devis gratuit."

@@ -50,6 +50,8 @@ Comment s’y retrouver ? Comment éviter les erreurs qui coûtent cher et font 
 
 Cet article vous aide à faire le bon choix, sans jargon ni promesse creuse, avec une approche claire et centrée sur **Villeurbanne**. Exemples concrets à l’appui, vous saurez ce qu’il faut vraiment regarder avant de confier votre problème à un dératiseur.
 
+Pour comparer concrètement les entreprises de la ville, avis et tarifs à l’appui, lisez aussi notre page sur [la meilleure dératisation à Villeurbanne](/meilleure-deratisation-villeurbanne/).
+
 ## Pourquoi Villeurbanne est-elle un terrain propice aux infestations de rats et de souris ?
 
 À Villeurbanne, certains quartiers subissent bien plus que d’autres les invasions de rongeurs : Gratte-Ciel, Flachet, Grandclément, Cusset… Gardiens d’immeubles, boulangers, restaurateurs du coin : tous font le même constat.

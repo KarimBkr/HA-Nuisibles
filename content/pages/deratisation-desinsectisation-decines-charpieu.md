@@ -1,4 +1,5 @@
 ---
+noindex: true
 slug: "deratisation-desinsectisation-decines-charpieu"
 title: "Dératisation Décines-Charpieu : rats, guêpes, insectes en 24h"
 description: "Dératisation, désinsectisation et nids de guêpes à Décines-Charpieu (69150) : maisons, immeubles et commerces. Technicien certifié sous 24h, devis gratuit."
