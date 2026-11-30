@@ -12,8 +12,8 @@ Tous les faits viennent de la grille « Tarifs 2026 » et de l'ancien site. Rien
 - **Zones desservies** : Villeurbanne, Lyon (1er au 9e), Bron, Caluire-et-Cuire, Vénissieux, Vaulx-en-Velin, Décines-Charpieu.
 - **Photos** : au moins 20 vraies photos (équipe, véhicule, matériel, interventions avec l'accord des clients), puis 2 à 4 par semaine.
 
-## Description (750 caractères maximum)
-HA Nuisibles intervient à Villeurbanne, Lyon et dans toute la métropole pour la dératisation, la désinsectisation, les punaises de lit, les nids de guêpes et de frelons, le dépigeonnage, la démoustication et la désinfection. Techniciens certifiés Certibiocide, intervention sous 24h, diagnostic gratuit, devis sans engagement et garantie de résultat. Particuliers, restaurants, hôtels, syndics et collectivités. Du lundi au samedi de 9h à 18h, urgences le dimanche. Réservation en ligne sur ha-nuisibles.fr.
+## Description (750 caractères maximum, sans adresse de site : les règles de Google déconseillent les liens dans la description)
+HA Nuisibles intervient à Villeurbanne, Lyon et dans toute la métropole pour la dératisation, la désinsectisation, les punaises de lit, les nids de guêpes et de frelons, le dépigeonnage, la démoustication et la désinfection. Techniciens certifiés Certibiocide, intervention sous 24h, diagnostic gratuit, devis sans engagement et garantie de résultat. Particuliers, restaurants, hôtels, syndics et collectivités. Du lundi au samedi de 9h à 18h, urgences le dimanche. Réservation en ligne possible depuis le bouton « Réserver » de la fiche.
 
 ## Services (prix de la grille Tarifs 2026)
 | Service | Prix | Description courte |
