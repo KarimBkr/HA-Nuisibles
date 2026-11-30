@@ -140,7 +140,7 @@ Particulier ou professionnel, notre équipe vous propose un dépigeonnage sur me
 
 - [**Désinsectisation**](/quest-ce-que-la-desinsectisation/) : punaises de lit, cafards, moustiques, fourmis…
 - [**Démoustication**](/demoustication/) : protection contre la prolifération des moustiques.
-- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-de-temps-dure-une-deratisation/)).
+- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-temps-dure-deratisation/)).
 - [**Désinfection**](/desinfection/) : élimination des germes et virus dans les lieux infestés.
 
 ## Dépigeonnage Villeurbanne : une intervention locale, rapide et sur mesure

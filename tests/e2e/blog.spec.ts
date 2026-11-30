@@ -1,7 +1,7 @@
 import inventory from "../../content/url-inventory.json";
 import { test, expect, SCREENSHOTS, DESKTOP, MOBILE } from "./serve";
 
-const POSTS = inventory.filter((i) => i.type === "post").map((i) => i.path);
+const POSTS = inventory.filter((i) => i.type === "post" && !("redirect" in i)).map((i) => i.path); // M82: merged posts are 301-redirected
 const CATEGORIES = inventory.filter((i) => i.type === "category").map((i) => i.path);
 
 test("blog: the index pages link every post, pagination next/prev work", async ({ page }) => {

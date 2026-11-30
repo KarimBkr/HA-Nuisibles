@@ -9,7 +9,7 @@ const PAGES = [
   "/tarifs/",
   "/mentions-legales/",
   "/conseils-nuisibles/",
-  "/combien-de-temps-dure-une-deratisation/",
+  "/combien-temps-dure-deratisation/",
   "/page-introuvable-m48/",
 ];
 const AXE = require.resolve("axe-core/axe.min.js");

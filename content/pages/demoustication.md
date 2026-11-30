@@ -121,6 +121,6 @@ Un jardin bien traité devient beaucoup moins attractif pour les moustiques, et 
 [![Service de dératisation](/images/entreprise-de-deratisation-lyon-villeurbanne.webp)](/deratisation-lyon-2/)
 
 - [**Désinsectisation**](/quest-ce-que-la-desinsectisation/) : punaises de lit, cafards, moustiques, fourmis…
-- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-de-temps-dure-une-deratisation/)).
+- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-temps-dure-deratisation/)).
 - [**Dépigeonnage**](/depigeonnage/) : éloignement et prévention des nuisances causées par les pigeons.
 - [**Désinfection**](/desinfection/) : élimination des germes et virus dans les lieux infestés.

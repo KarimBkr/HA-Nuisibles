@@ -18,6 +18,14 @@ faq:
     a: "Surveillez l’apparition de piqûres dans les jours suivant un voyage ou un séjour à l’hôtel. Inspectez minutieusement vos bagages et leurs coutures à la recherche de petits points noirs ou d’insectes."
   - q: "Les punaises de lit transmettent-elles des maladies ?"
     a: "Non, elles ne sont pas vectrices de maladies infectieuses. Elles provoquent cependant un [stress important](https://www.ameli.fr/assure/sante/themes/punaises-lit/definition-symptomes-signes-infestation), des troubles du sommeil et des réactions cutanées parfois sévères chez les personnes sensibles."
+  - q: "Les punaises de lit vivent-elles seulement dans le lit ?"
+    a: "Non. Elles occupent aussi le sommier, les meubles proches, les plinthes, les fissures et les prises électriques. Elles fuient la lumière et choisissent tout recoin sombre et étroit près de l’endroit où vous dormez."
+  - q: "Combien de temps faut-il pour s’en débarrasser complètement ?"
+    a: "Tout dépend du niveau d’infestation. Un traitement professionnel demande souvent plusieurs passages espacés de 10 à 15 jours. Ce suivi est indispensable : des œufs peuvent encore éclore jusqu’à 15 jours après la première intervention."
+  - q: "La vapeur est-elle efficace contre les punaises ?"
+    a: "Oui, si l’appareil produit une vapeur à plus de 120 °C. Elle tue les punaises et leurs œufs. Elle doit pourtant s’intégrer à un traitement global pour éviter une réinfestation."
+  - q: "Faut-il laver tout son linge en cas d’infestation ?"
+    a: "Oui. Lavez tous les textiles à 60 °C minimum. Ce qui ne se lave pas passe au sèche-linge en mode chaud ou reste au moins deux semaines dans un sac hermétique."
 oldUrl: "https://hanuisibles.fr/comment-savoir-si-on-a-des-punaises-de-lit/"
 oldTitle: "Comment Savoir Si On A Des Punaises De Lit ? Les Signes"
 oldDescription: "Découvrez les signes infaillibles d'une infestation : piqûres, traces de sang, déjections et odeurs. Guide complet pour détecter les punaises de lit."
@@ -51,7 +59,7 @@ Le cycle biologique comprend 5 stades larvaires, chacun nécessitant un repas de
 
 À une température de 20-25°C, le cycle complet de l’œuf à l’adulte dure 5 à 6 semaines.
 
-Lucifuges, les [punaises de lit](/punaises-de-lit-que-faire/) se nourrissent la nuit tous les **3 à 7 jours**. Elles peuvent toutefois survivre plusieurs mois sans s’alimenter, ce qui complique leur élimination.
+Elles sortent la nuit, attirées par la chaleur de votre corps et le dioxyde de carbone que vous rejetez en dormant. Lucifuges, les [punaises de lit](/punaises-de-lit-que-faire/) se nourrissent la nuit tous les **3 à 7 jours**. Elles peuvent toutefois survivre plusieurs mois sans s’alimenter, ce qui complique leur élimination.
 
 ## Quels signes corporels pour reconnaître les piqûres de punaises de lit ?
 
@@ -67,6 +75,10 @@ Les [piqûres](https://sante.gouv.fr/sante-et-environnement/risques-microbiologi
 Elles ciblent les parties découvertes pendant le sommeil : visage, cou, bras, épaules et jambes.
 
 Contrairement aux puces qui s’attaquent aux chevilles, les punaises évitent généralement les plis ou les zones couvertes par les vêtements.
+
+Une piqûre isolée ne prouve rien. En revanche, de nouvelles piqûres chaque matin, toujours sur la même zone du corps, doivent vous alerter. Surveillez aussi votre sommeil : réveils fréquents ou agitation nocturne inhabituelle peuvent trahir leur présence.
+
+Si vous relevez 2 ou 3 des signes décrits dans ce guide, une infestation est très probable.
 
 ### Quelles réactions cutanées et démangeaisons provoquent-elles ?
 
@@ -152,17 +164,28 @@ Thigmotactiques par nature, les punaises recherchent le contact étroit dans des
 -   **Structure du logement :** plinthes, papier peint décollé, prises électriques, fissures dans les murs ;
 -   **Objets du quotidien :** cadres photo, tringles à rideaux, livres, vêtements entassés.
 
+## Que ne faut-il surtout pas faire en cas de doute ?
+
+Le réflexe d’agir vite peut aggraver la situation :
+
+-   **Ne jetez pas votre matelas tout de suite :** les punaises occupent souvent aussi le sommier, les murs ou les meubles ;
+-   **Ne déplacez pas les objets infestés vers d’autres pièces :** vous étendriez le problème à tout le logement.
+
+Isolez plutôt la zone, évaluez l’ampleur de l’infestation et agissez avec méthode.
+
 ## Comment comprendre la propagation et l’urgence d’agir rapidement ?
 
 La reproduction des punaises est exponentielle. Une femelle fécondée peut engendrer des centaines de descendants en quelques mois.
 
-Voyageuses passives, elles contaminent facilement valises, vêtements et objets personnels lors de déplacements.
+Leur présence n’a rien à voir avec un manque d’hygiène. Elles arrivent surtout avec les voyages, les déplacements ou un meuble d’occasion. Voyageuses passives, elles contaminent facilement valises, vêtements et objets personnels lors de déplacements.
 
 Leur capacité à se disperser via les gaines techniques, les prises électriques et les fissures rend l’attentisme particulièrement dangereux. Plus vous attendez, plus le traitement sera long et complexe.
 
 Chez **HA Nuisibles**, nous proposons une [intervention sous 24h](/punaise-de-lit-a-villeurbanne/) pour stopper la propagation et traiter le problème à la racine, avant qu’il ne s’étende à d’autres pièces ou logements voisins. ⏱️
 
 ## Pourquoi faire appel à un professionnel pour une détection et un traitement efficaces ?
+
+Un particulier peut parfois s’en sortir seul si l’infestation est récente et limitée à une seule pièce. Un traitement à la vapeur, complété par des housses anti-punaises qui bloquent leur cycle de vie, peut alors suffire. Dans la plupart des cas, un professionnel reste nécessaire : les punaises sont résistantes, bien cachées et reviennent si le traitement est incomplet.
 
 Les insecticides grand public échouent souvent face aux résistances génétiques développées par les punaises. Pire encore, leur utilisation inappropriée risque de disperser les insectes vers d’autres zones du logement.
 
@@ -172,10 +195,10 @@ Faire appel à un expert garantit une éradication complète et durable. Chez **
 -   **Protocoles avancés :** traitements thermiques (vapeur sèche, cryogénisation) ou applications chimiques homologuées selon la situation ;
 -   **Suivi rigoureux :** passages de contrôle indispensables pour éliminer les œufs éclos tardivement et confirmer l’éradication totale.
 
-Nos interventions sont adaptées à chaque situation, que vous soyez particulier, hôtelier ou gestionnaire de résidence.
+Nos interventions sont adaptées à chaque situation, que vous soyez particulier, hôtelier ou gestionnaire de résidence. Nos techniciens sont certifiés Certibiocide et interviennent aussi en urgence. Découvrez [notre traitement des punaises de lit à Lyon](/entreprise-punaises-de-lit-lyon/).
 
 ## Conclusion : comment rester vigilant pour protéger votre logement ?
 
 Savoir identifier les **premiers signes d’une infestation** (piqûres alignées, petits points noirs sur le matelas, peaux de mue) constitue votre meilleure défense. La rapidité de votre réaction détermine directement la complexité et le [coût du traitement](/prix-traitement-punaise-de-lit/).
 
-Ne laissez pas le doute s’installer. Si vous observez ces symptômes dans votre logement, contactez **HA Nuisibles** pour un diagnostic professionnel sur Lyon et sa métropole. Nos experts vous accompagnent pour retrouver un environnement sain et des nuits paisibles. 😴
+Ne laissez pas le doute s’installer : mieux vaut une fausse alerte qu’une infestation prise trop tard. Si vous observez ces symptômes dans votre logement, contactez **HA Nuisibles** pour un diagnostic professionnel sur Lyon et sa métropole. Nos experts vous accompagnent pour retrouver un environnement sain et des nuits paisibles. 😴

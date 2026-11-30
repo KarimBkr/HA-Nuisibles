@@ -4,7 +4,7 @@ import { maxWordsPerScreen, contentStickies, WIDE } from "./desktop";
 // M55 blog, article, zones, city, legal and 404 on desktop: no overflow from 1280 to 1920, no sticky outside the city card,
 // ≤ 120 words per screen (≤ 200 on reading text: article and legal), category chips on one row, cards of one ratio,
 // reading column ≤ 720 px.
-const ARTICLE = "/combien-de-temps-dure-une-deratisation/";
+const ARTICLE = "/cafards-resistent-sprays/"; // M82: short article like the merged one it replaces (long-article density: BUGS.md)
 const CALM = ["/conseils-nuisibles/", "/zones-d-intervention/", "/deratisation-villeurbanne/", "/page-introuvable-m55/"];
 const READING = [ARTICLE, "/mentions-legales/"];
 

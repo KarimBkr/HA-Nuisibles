@@ -7,8 +7,8 @@ const OUT = path.resolve(__dirname, "../../out");
 const OWN = ["/", "/contact/", "/conseils-nuisibles/"];
 
 test("content: every old page and post is exported at its old URL, plus a 404", () => {
-  const served = inventory.filter((i) => (i.type === "page" || i.type === "post") && !OWN.includes(i.path));
-  expect(served).toHaveLength(69);
+  const served = inventory.filter((i) => (i.type === "page" || i.type === "post") && !("redirect" in i) && !OWN.includes(i.path));
+  expect(served).toHaveLength(64); // M82: 5 merged posts are 301-redirected (vercel.json)
   for (const { path: p } of served) expect(fs.existsSync(path.join(OUT, p, "index.html")), p).toBe(true);
   expect(fs.existsSync(path.join(OUT, "404.html"))).toBe(true);
 });

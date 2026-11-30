@@ -33,7 +33,7 @@ test("contact old-site text sits in a closed details", async ({ page }) => {
 
 test("article H2 in the prose is serif", async ({ page }) => {
   await page.setViewportSize(DESKTOP);
-  await page.goto("/combien-de-temps-dure-une-deratisation/");
+  await page.goto("/combien-temps-dure-deratisation/");
   const ff = await page.locator(".prose-body h2").first().evaluate((h) => getComputedStyle(h).fontFamily);
   expect(ff).toMatch(/serif/i);
   expect(ff).not.toMatch(/^Poppins/);

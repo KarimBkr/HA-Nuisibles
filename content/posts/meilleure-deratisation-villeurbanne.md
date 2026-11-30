@@ -20,7 +20,11 @@ faq:
   - q: "Peut-on dératiser soi-même ?"
     a: "Oui… mais rarement avec succès. Les pièges du commerce sont peu efficaces. Une intervention professionnelle **garantit des résultats rapides et durables.**"
   - q: "HA Nuisibles intervient-elle aussi pour les commerces ?"
-    a: "Oui. Restaurants, boulangeries, locaux techniques, bureaux… l’entreprise est **habilitée à traiter les ERP.**\n\n* * *"
+    a: "Oui. Restaurants, boulangeries, locaux techniques, bureaux… l’entreprise est **habilitée à traiter les ERP.**"
+  - q: "Comment choisir un dératiseur fiable ?"
+    a: "Vérifiez la certification Certibiocide, l’ancienneté et les avis clients. Préférez un professionnel qui s’engage sur une garantie de résultat."
+  - q: "En combien de temps un dératiseur intervient-il en urgence ?"
+    a: "À Villeurbanne, HA Nuisibles s’engage à intervenir sous 24h."
 oldUrl: "https://hanuisibles.fr/meilleure-deratisation-villeurbanne/"
 oldTitle: "Dératisation Villeurbanne : meilleure entreprise en 2025 (avis & tarifs)"
 oldDescription: "Qui est la meilleure entreprise de dératisation à Villeurbanne en 2025 ? Découvrez notre recommandation, avis clients, prix et méthode professionnelle."
@@ -52,6 +56,13 @@ Autant d’endroits où les rats et les souris peuvent **s’introduire, se cach
 
 Contrairement aux idées reçues, **les rongeurs n’attendent pas la nuit pour se déplacer**. Quand l’infestation est importante, ils sortent **même en journée**. Ce n’est alors plus une suspicion, mais une **menace sanitaire et structurelle.**
 
+### Quels signes doivent vous alerter ?
+
+-   **Les crottes :** en fuseau, de 10 à 20 mm pour les rats, de 3 à 8 mm pour les souris.
+-   **Les bruits la nuit :** des grattements dans les cloisons, surtout entre 22h et 4h.
+-   **Les traces de gras :** des marques sombres le long des plinthes, laissées par le pelage.
+-   **Les traces de dents :** une souris passe par un trou de 6 mm, un rat par un trou de 20 mm.
+
 * * *
 
 ## Que risquent les particuliers face à une infestation de rats ou de souris ?
@@ -59,7 +70,8 @@ Contrairement aux idées reçues, **les rongeurs n’attendent pas la nuit pour 
 Beaucoup pensent que les rats sont « juste désagréables ». Leur présence peut pourtant avoir **de graves conséquences** :
 
 -   **Dégâts matériels** : câbles rongés, gaines électriques, cloisons creusées.
--   **Contamination** : urines, excréments, transmission de maladies (leptospirose, salmonellose, etc.).
+-   **Contamination** : les rats transmettent plus de 40 maladies (leptospirose, salmonellose, hantavirus…) par leur urine et leurs excréments. Un nettoyage et une désinfection sont parfois nécessaires.
+-   **Rongeage permanent** : leurs incisives poussent d’environ 0,4 mm par jour. Ils rongent sans arrêt isolants et câbles électriques.
 -   **Nidification** : isolation détériorée, odeurs insoutenables, reproduction rapide.
 -   **Insalubrité** : logement déclaré non décent, surtout en location.
 -   **Conflits en copropriété** : un logement infesté contamine les autres.
@@ -78,7 +90,7 @@ En matière de rongeurs, **chaque jour compte** : une colonie peut doubler en qu
 
 ### ✔️ Un **diagnostic sérieux**, pas juste un devis au téléphone
 
-Un bon professionnel prend le temps d’inspecter combles, murs creux, caves, cuisines et extérieurs **avant de proposer un traitement.**
+Un bon professionnel prend le temps d’inspecter combles, murs creux, caves, canalisations, cuisines et extérieurs **avant de proposer un traitement.** Il identifie l’espèce (rat surmulot *Rattus norvegicus*, rat noir *Rattus rattus*, souris *Mus musculus*), la taille de la colonie et les points d’entrée.
 
 ### ✔️ Des produits professionnels et sécurisés
 
@@ -86,11 +98,15 @@ Les meilleurs utilisent des **boîtes sécurisées avec appâts rodenticides agr
 
 ### ✔️ Une traçabilité et un suivi
 
-Le professionnel doit fournir un **rapport d’intervention**, un **plan d’action clair**, et prévoir parfois **plusieurs passages.**
+Le professionnel doit fournir un **rapport d’intervention**, un **plan d’action clair**, et prévoir parfois **plusieurs passages.** Il doit aussi pouvoir vous remettre les fiches de données de sécurité (FDS) des produits utilisés.
+
+### ✔️ Une vraie expérience du terrain
+
+Le certificat Certibiocide est obligatoire pour appliquer des biocides professionnels. L’expérience compte autant : un rat se méfie de tout objet nouveau (néophobie). Un [dératiseur expérimenté](/choisir-deratiseur-villeurbanne/) sait contourner cette méfiance pour que les appâts soient vite consommés. Pour aller plus loin, lisez notre guide du [meilleur spécialiste anti-nuisibles](/meilleur-specialiste-anti-nuisibles-lyon-guide-2026/).
 
 ### ✔️ Des tarifs justes et transparents
 
-Ni sous-facturés (au risque d’un travail bâclé), ni abusifs. Chez HA Nuisibles : **20 €/boîte** (rats), **10 €/boîte** (souris), + déplacement 70 €.
+Ni sous-facturés (au risque d’un travail bâclé), ni abusifs. Un devis gratuit, détaillé et fixé avant l’intervention doit indiquer le déplacement, la main-d’œuvre, les produits et le nombre de passages. Méfiez-vous des prix flous ou trop bas : ils cachent souvent des frais en plus. Pour comparer, consultez notre page sur le [prix d’une dératisation](/prix-deratisation/). Chez HA Nuisibles : **20 €/boîte** (rats), **10 €/boîte** (souris), + déplacement 70 €.
 
 * * *
 
@@ -117,7 +133,7 @@ Avant de proposer une solution, les techniciens **inspectent le logement sur pla
 -   de nids potentiels ;
 -   de dommages invisibles à l’œil nu.
 
-Ils prennent le temps **d’expliquer chaque étape au client** et de proposer **des conseils de prévention personnalisés**.
+Ils prennent le temps **d’expliquer chaque étape au client** et de proposer **des conseils de prévention personnalisés**. Ils connaissent le bâti de Villeurbanne, des immeubles anciens aux zones pavillonnaires de Croix-Luizet, ainsi que les réseaux d’égouts par lesquels circulent les rongeurs.
 
 ### 3\. **Des méthodes efficaces, propres et durables**
 
@@ -126,7 +142,10 @@ Les techniciens utilisent :
 -   des **pièges fermés sécurisés**, à effet différé (pas de cadavres visibles) ;
 -   des produits rodenticides **agréés selon la norme européenne** ;
 -   des **pièges mécaniques** si besoin (sans produits chimiques) ;
--   des interventions ciblées **par zone** (pas de pulvérisation inutile).
+-   des interventions ciblées **par zone** (pas de pulvérisation inutile) ;
+-   des pièges connectés, qui donnent l’alerte en temps réel sur les sites industriels.
+
+Pour empêcher le retour des rongeurs, ils bouchent les accès : grillage acier, ciment mêlé de verre, bas de porte renforcés et clapets anti-retour. À chaque passage de contrôle, ils vérifient la consommation des appâts et retirent les cadavres.
 
 Surtout, **ils reviennent** si nécessaire, jusqu’à l’**éradication complète**.
 

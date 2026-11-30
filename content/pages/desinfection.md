@@ -127,7 +127,7 @@ Nos experts certifiés utilisent des produits conformes aux normes sanitaires, p
 - [**Désinsectisation**](/quest-ce-que-la-desinsectisation/) : punaises de lit, cafards, moustiques, fourmis…
 - [**Démoustication**](/demoustication/) : protection contre la prolifération des moustiques.
 - [**Dépigeonnage**](/depigeonnage/) : éloignement et prévention des nuisances causées par les pigeons.
-- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-de-temps-dure-une-deratisation/)).
+- [**Dératisation**](/deratisation-lyon-2/) : rats et souris ([combien de temps dure-t-elle ?](/combien-temps-dure-deratisation/)).
 
 ## Conclusion : société de désinfection à Lyon et Villeurbanne, la garantie d'un environnement sain et sécurisé
 

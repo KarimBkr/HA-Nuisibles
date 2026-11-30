@@ -7,6 +7,7 @@ import { PESTS } from "@/config/services";
 import { site } from "@/config/site";
 import * as home from "@/config/home";
 import reviews from "../../content/reviews.json";
+import inventory from "../../content/url-inventory.json";
 
 // Every price and promise shown by the service template must come from the old site (.athanor/docs/OLD_SITE.md).
 const OLD = path.resolve(__dirname, "../../.athanor/docs/OLD_SITE.md");
@@ -69,11 +70,14 @@ describe.skipIf(!fs.existsSync(OLD))("facts", () => {
 // Text rework (M11–M13): each file of content/archive/<type>s/ is the imported body of an entry rewritten since.
 // The new body keeps every fact of the old one and adds none.
 const ARCHIVE = path.resolve(__dirname, "../../content/archive");
+// M82: archives of articles merged into another page and 301-redirected (vercel.json) have no live entry any more.
+const REDIRECTED = new Set(inventory.filter((i) => "redirect" in i).map((i) => i.path.replace(/\//g, "")));
+const REDIRECT_TO = new Map(inventory.flatMap((i) => ("redirect" in i ? [[i.path, i.redirect as string]] : [])));
 const archived = () =>
   ["pages", "posts"].flatMap((dir) => {
     const d = path.join(ARCHIVE, dir);
     if (!fs.existsSync(d)) return [];
-    return fs.readdirSync(d).map((f) => {
+    return fs.readdirSync(d).filter((f) => !REDIRECTED.has(f.replace(/\.md$/, ""))).map((f) => {
       return { slug: f.replace(/\.md$/, ""), old: matter(fs.readFileSync(path.join(d, f), "utf8")).content };
     });
   });
@@ -111,6 +115,9 @@ describe.skipIf(!fs.existsSync(OLD))("text rework", () => {
   for (const d of ["depigeonnage: lost 48", "depigeonnage: added 24", "deratisation-lyon-2: added 18", "deratisation-lyon-2: added 50",
     "deratisation-villeurbanne: lost 2"]) RECONCILED_HOURS.add(d);
   // Price lists aligned on the official grid « Tarifs novembre 2025 » (M60, .athanor/docs/TARIFFS_AUDIT.md).
+  // M82 merges: numbers that come from the merged (removed) article, see content/archive/posts/guide-cafards-blattes-elimination.md and meilleur-deratisueur-…
+  for (const d of ["15", "90", "12", "16", "20", "25", "35", "30"]) RECONCILED_HOURS.add(`guide-cafards-blattes: added ${d}`);
+  for (const d of ["8", "22", "40", "0,4"]) RECONCILED_HOURS.add(`meilleure-deratisation-villeurbanne: added ${d}`);
   for (const d of ["deratisation-lyon-2: added 70", "tarif-desinsectisation-lyon: lost 600", "tarif-desinsectisation-lyon: added 450"]) RECONCILED_HOURS.add(d);
   // M62 (D-I2): prose prices rewritten on the grid (amounts, « + déplacement 70 € », « surface < 80 m² », « Tarifs novembre 2025 »).
   for (const [slug, lost, added] of [
@@ -139,7 +146,7 @@ describe.skipIf(!fs.existsSync(OLD))("text rework", () => {
       for (const x of o) if (!n.has(x)) diffs.push(`${slug}: lost ${x}`);
       for (const x of n) if (!o.has(x)) diffs.push(`${slug}: added ${x}`);
       const nl = links(body);
-      for (const l of links(old)) if (!nl.has(l)) diffs.push(`${slug}: lost link ${l}`);
+      for (const l of links(old)) if (!nl.has(REDIRECT_TO.get(l) ?? l)) diffs.push(`${slug}: lost link ${l}`);
     }
     expect(diffs.filter((d) => !RECONCILED_HOURS.has(d))).toEqual([]);
   });

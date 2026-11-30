@@ -290,7 +290,20 @@ for (const h of ["/nos-services/", "/tarifs/", "/rendez-vous/", `tel:${site.phon
 for (const u of indexable) if (!sitemapUrls.has(u)) errors.push(`sitemap: missing ${u}`);
 for (const u of sitemapUrls) if (!indexable.includes(u)) errors.push(`sitemap: lists a non-page ${u}`);
 if (!sitemapUrls.has(abs("/zones-d-intervention/"))) errors.push("sitemap: zones hub missing");
-for (const i of inventory) if (!resolves(i.path)) errors.push(`old URL not served: ${i.path}`);
+// M82: an old URL is either served or 301-redirected by vercel.json to a served page; a redirected URL is neither served, in the sitemap nor linked.
+const vercelRedirects: { source: string; destination: string; permanent: boolean }[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "vercel.json"), "utf8")).redirects;
+const redirected = new Set<string>();
+for (const i of inventory as { path: string; redirect?: string }[]) {
+  if (!i.redirect) { if (!resolves(i.path)) errors.push(`old URL not served: ${i.path}`); continue; }
+  redirected.add(i.path);
+  if (resolves(i.path)) errors.push(`redirected URL still served: ${i.path}`);
+  if (!resolves(i.redirect)) errors.push(`redirect target missing: ${i.path} → ${i.redirect}`);
+  if (sitemapUrls.has(abs(i.path))) errors.push(`sitemap lists redirected ${i.path}`);
+  for (const src of [i.path, i.path.replace(/\/$/, "")])
+    if (!vercelRedirects.some((r) => r.source === src && r.destination === i.redirect && r.permanent)) errors.push(`vercel.json: no permanent redirect ${src} → ${i.redirect}`);
+}
+for (const r of vercelRedirects) if (!redirected.has(r.source.replace(/\/?$/, "/"))) errors.push(`vercel.json: redirect ${r.source} not in url-inventory.json`);
+for (const p of pages) for (const m of p.html.matchAll(/href="(\/[^"#?]*)/g)) if (redirected.has(m[1])) errors.push(`${p.url}: links redirected ${m[1]}`);
 
 // M78 query map (.athanor/docs/SEO_MAP.md, workshop file: skipped when absent): one target per query, live rows = keywords.json.
 const MAP = path.join(process.cwd(), ".athanor/docs/SEO_MAP.md");

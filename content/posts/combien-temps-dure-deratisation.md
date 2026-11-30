@@ -33,7 +33,7 @@ Il faut distinguer deux délais :
 - **le délai de prise en charge** : chaque heure compte pour stopper la prolifération. C’est pourquoi [HA Nuisibles intervient](/) sous 24h à Lyon et Villeurbanne ;
 - **la durée du traitement curatif** : l’élimination complète de la colonie s’inscrit dans la durée.
 
-En moyenne, une [dératisation efficace](https://www.prix-pose.com/magazine/combien-de-temps-dure-une-deratisation) nécessite **3 à 5 semaines** pour garantir une extermination totale. Ce laps de temps correspond aux cycles biologiques des [nuisibles](/conseils-nuisibles/) et au mode d’action des produits biocides professionnels.
+En moyenne, une [dératisation efficace](https://www.prix-pose.com/magazine/combien-temps-dure-deratisation/) nécessite **3 à 5 semaines** pour garantir une extermination totale. Ce laps de temps correspond aux cycles biologiques des [nuisibles](/conseils-nuisibles/) et au mode d’action des produits biocides professionnels.
 
 Un effet « foudroyant » immédiat serait contre-productif : il alerterait les membres dominants de la colonie, qui cesseraient de consommer les appâts.
 
@@ -41,6 +41,8 @@ La durée exacte dépend de l’ancienneté de l’infestation :
 
 - une présence mineure détectée tôt peut être résolue en **10 à 15 jours** ;
 - une colonie de [rats](/combien-de-temps-vit-un-rat-comment-eliminer/) installée depuis plusieurs mois dans les murs ou les sous-sols nécessite un traitement pouvant s’étendre jusqu’à **6 semaines**, avec plusieurs passages de contrôle.
+
+Dans un logement peu infesté, l’effet des appâts ou des pièges se voit dès les premiers jours. Avec beaucoup de rongeurs, il faut plusieurs passages.
 
 La patience et la rigueur du suivi sont les clés de l’efficacité.
 
@@ -65,6 +67,8 @@ Le niveau d’[infestation](https://www.m-habitat.fr/astuces-bricolage/insectes-
 La configuration des lieux impacte l’efficacité de nos méthodes. Dans un appartement moderne, les zones de nidification sont limitées. Dans une maison ancienne avec vides sanitaires ou doubles cloisons, les rongeurs disposent de refuges difficiles d’accès.
 
 L’accès aux **zones** de nidification est le principal défi technique. Si les rongeurs nichent dans les **murs** ou sous des planchers, nous devons les attirer vers l’extérieur, ce qui allonge le traitement.
+
+Quand les rongeurs occupent un espace difficile d’accès, nous ajustons le dispositif au fil du traitement.
 
 L’encombrement (caves remplies, garages) offre des cachettes infinies et ralentit la progression des agents actifs. Un environnement dégagé permet une circulation optimale des rongeurs vers les dispositifs de contrôle.
 
@@ -122,13 +126,15 @@ Le choix de la méthode détermine la vitesse des résultats. Il existe un compr
 | **Piégeage connecté** (e-traps) | Immédiat | Moyenne (3 à 6 semaines) | Permet une intervention ciblée dès l’alerte. Optimise le temps de technicien mais ne remplace pas la stratégie globale. |
 | **Traitement par gaz** (phosphine, pro seulement) | Très rapide (24h à 48h) | Très courte (2 à 5 jours) | Réservé à des cas spécifiques (industrie) et interdit en habitation. Efficacité totale quasi-immédiate mais logistique lourde. |
 
+Un traitement chimique demande aussi une surveillance régulière et le retrait des cadavres. Cela allonge un peu l’intervention.
+
 Le piégeage mécanique seul donne l’illusion d’une action rapide, mais échoue souvent à éliminer les reproductrices cachées.
 
 Nous privilégions donc une approche mixte ou chimique pour que l’infestation ne reparte pas. Les **solutions** chimiques modernes assurent que même les individus dominants finissent par consommer le produit.
 
 ## Comment accélérer l’efficacité et éviter le retour des rongeurs ? ⚡
 
-Votre implication fait la différence : une collaboration active permet souvent de gagner une à deux semaines sur le planning d’éradication.
+Votre réactivité compte d’abord : plus le traitement démarre tôt, plus il est efficace. Votre implication fait ensuite la différence : une collaboration active permet souvent de gagner une à deux semaines sur le planning d’éradication.
 
 ### Bien préparer votre logement avant notre passage
 

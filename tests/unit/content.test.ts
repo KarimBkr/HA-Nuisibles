@@ -20,7 +20,7 @@ const plain = (md: string) => md.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace
 describe("imported content", () => {
   it("has every old page and post", () => {
     expect(pages).toHaveLength(33);
-    expect(posts).toHaveLength(39);
+    expect(posts).toHaveLength(34); // M82: 5 duplicate posts merged and 301-redirected
     expect(pages.find((p) => p.file === "home.md")?.data.slug).toBe("");
   });
 

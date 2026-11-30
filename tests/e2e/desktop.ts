@@ -10,7 +10,7 @@ export const DESKTOP_PAGES = [
   "/contact/",
   "/rendez-vous/",
   "/conseils-nuisibles/",
-  "/combien-de-temps-dure-une-deratisation/",
+  "/combien-temps-dure-deratisation/",
   "/mentions-legales/",
   "/page-introuvable-m51/",
 ];

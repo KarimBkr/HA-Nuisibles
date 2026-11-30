@@ -27,7 +27,7 @@ test("m71: trust pages", async ({ page }) => {
   await expect(page.locator("[data-reviews] figure")).toHaveCount(Math.min(3, data.items.length));
   await expect(page.locator("[data-reviews]")).toContainText(data.rating.count);
   // A post whose update date is later than its publication shows both.
-  await page.goto("/combien-de-temps-dure-une-deratisation/");
+  await page.goto("/combien-de-temps-vit-un-rat-comment-eliminer/"); // M82: the merged post is redirected
   await expect(page.locator("time[data-updated]")).toHaveAttribute("datetime", "2025-10-08");
   await expect(page.locator("main")).toContainText("Mis à jour le");
 });

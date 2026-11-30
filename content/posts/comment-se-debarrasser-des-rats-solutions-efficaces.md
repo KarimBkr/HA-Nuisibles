@@ -152,7 +152,7 @@ Les plaques de glu utilisent une colle industrielle ultra-forte.
 
 ## Traitements chimiques : quand utiliser raticides et appâts pour une action radicale ?
 
-En cas d’[infestation importante](/combien-de-temps-dure-une-deratisation/), la lutte chimique devient incontournable.
+En cas d’[infestation importante](/combien-temps-dure-deratisation/), la lutte chimique devient incontournable.
 
 Chez HA Nuisibles, nous utilisons exclusivement des raticides professionnels certifiés, plus concentrés et appétents que les produits grand public. Cette qualité est indispensable pour contourner la méfiance du rat et garantir une mortalité totale de la colonie.
 

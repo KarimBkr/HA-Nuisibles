@@ -148,7 +148,7 @@ export const PEST_PAGES: PestPage[] = [
       },
     ],
     articles: [
-      "guide-cafards-blattes-elimination",
+      "guide-cafards-blattes",
       "comment-savoir-si-on-a-des-cafards-signes-infestation",
       "cafards-resistent-sprays",
       "cafards-restaurant-intervention-rapide-discrete-lyon",

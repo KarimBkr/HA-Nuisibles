@@ -168,7 +168,7 @@ Les méthodes « grand-mère » et les produits grand public (gels, pièges) mon
 - vous trouvez des oothèques ;
 - les signes persistent après un premier nettoyage.
 
-Chez [HA Nuisibles](/meilleur-specialiste-anti-nuisibles-lyon-villeurbanne/), nous vous garantissons une **intervention sous 24h** pour stopper net la prolifération. Nos techniciens appliquent des protocoles stricts, avec des gels biocides de dernière génération et des régulateurs de croissance qui ciblent adultes et larves.
+Chez [HA Nuisibles](/meilleur-specialiste-anti-nuisibles-lyon-guide-2026/), nous vous garantissons une **intervention sous 24h** pour stopper net la prolifération. Nos techniciens appliquent des protocoles stricts, avec des gels biocides de dernière génération et des régulateurs de croissance qui ciblent adultes et larves.
 
 Nous offrons une **garantie de résultat** : l’éradication totale de la colonie, grâce à un suivi rigoureux et une expertise technique éprouvée.
 

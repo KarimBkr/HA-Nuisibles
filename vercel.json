@@ -1,0 +1,55 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/combien-de-temps-dure-une-deratisation",
+      "destination": "/combien-temps-dure-deratisation/",
+      "permanent": true
+    },
+    {
+      "source": "/combien-de-temps-dure-une-deratisation/",
+      "destination": "/combien-temps-dure-deratisation/",
+      "permanent": true
+    },
+    {
+      "source": "/comment-savoir-si-on-a-des-punaises-de-lit-les-signes-qui-ne-trompent-pas",
+      "destination": "/comment-savoir-si-on-a-des-punaises-de-lit/",
+      "permanent": true
+    },
+    {
+      "source": "/comment-savoir-si-on-a-des-punaises-de-lit-les-signes-qui-ne-trompent-pas/",
+      "destination": "/comment-savoir-si-on-a-des-punaises-de-lit/",
+      "permanent": true
+    },
+    {
+      "source": "/guide-cafards-blattes-elimination",
+      "destination": "/guide-cafards-blattes/",
+      "permanent": true
+    },
+    {
+      "source": "/guide-cafards-blattes-elimination/",
+      "destination": "/guide-cafards-blattes/",
+      "permanent": true
+    },
+    {
+      "source": "/meilleur-specialiste-anti-nuisibles-lyon-villeurbanne",
+      "destination": "/meilleur-specialiste-anti-nuisibles-lyon-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/meilleur-specialiste-anti-nuisibles-lyon-villeurbanne/",
+      "destination": "/meilleur-specialiste-anti-nuisibles-lyon-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/meilleur-deratisueur-villeurbanne-comparatif-avis",
+      "destination": "/meilleure-deratisation-villeurbanne/",
+      "permanent": true
+    },
+    {
+      "source": "/meilleur-deratisueur-villeurbanne-comparatif-avis/",
+      "destination": "/meilleure-deratisation-villeurbanne/",
+      "permanent": true
+    }
+  ]
+}
