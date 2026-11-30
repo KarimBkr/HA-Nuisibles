@@ -13,7 +13,7 @@ const intro = (label: string) => `Nos articles « ${label} » : conseils pour re
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { cat } = await params;
-  return pageMetadata({ title: `${CATEGORIES[cat]} – Conseils nuisibles`, description: intro(CATEGORIES[cat]), path: `/category/${cat}/` });
+  return pageMetadata({ title: `${CATEGORIES[cat]} – Conseils nuisibles`, description: intro(CATEGORIES[cat]), path: `/category/${cat}/`, noindex: true });
 }
 
 export default async function CategoryPage({ params }: Params) {

@@ -12,7 +12,7 @@ export const generateStaticParams = () => Array.from({ length: pageCount() - 1 }
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { n } = await params;
   const blog = getEntry("conseils-nuisibles")!;
-  return pageMetadata({ title: `${blog.h1} – page ${n}`, description: `${blog.description} Page ${n}.`, path: `/conseils-nuisibles/page/${n}/` });
+  return pageMetadata({ title: `${blog.h1} – page ${n}`, description: `${blog.description} Page ${n}.`, path: `/conseils-nuisibles/page/${n}/`, noindex: true });
 }
 
 export default async function BlogPage({ params }: Params) {

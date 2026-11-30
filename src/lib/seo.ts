@@ -10,12 +10,14 @@ import { fromPrice } from "@/config/tariffs";
 
 export const absUrl = (p: string) => new URL(p, site.url).toString();
 
-export function pageMetadata({ title, description, path, image }: { title: string; description: string; path: string; image?: string }): Metadata {
+// noindex: list pages with no value in search (categories, blog pages 2+); links stay followed, the sitemap omits them.
+export function pageMetadata({ title, description, path, image, noindex }: { title: string; description: string; path: string; image?: string; noindex?: boolean }): Metadata {
   const images = [absUrl(image || hero.image)];
   return {
     title,
     description,
     alternates: { canonical: path },
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: { type: "website", locale: "fr_FR", siteName: site.name, url: path, title, description, images },
     twitter: { card: "summary_large_image", title, description, images },
   };
