@@ -30,9 +30,9 @@ Depuis la refonte « bureau » (novembre 2026), chaque page n'a qu'une seule col
 6. **Blog, article, zones, mentions, 404** : filtres sur une ligne, cartes de même format ; articles et pages légales en colonne de lecture étroite (≤ 720 px) ; zones en sections numérotées.
 7. Redimensionner la fenêtre de 1280 à 1920 px : jamais de barre de défilement horizontale ; puis passer en largeur mobile : la version mobile est inchangée.
 
-## Tarifs et rendez-vous (grille de novembre 2025)
+## Tarifs et rendez-vous (grille « Tarifs 2026 »)
 
-1. **/tarifs/** : « Diagnostic Gratuit » et « Déplacement 70 € » en haut, puis les 7 catégories numérotées ; comparer chaque ligne avec le PDF « Tarifs Novembre 2025 » (25 lignes : prestation, prix, condition). Aucun montant arrondi, aucune mention HT/TTC. Sur mobile (360–390 px), pas de défilement horizontal.
+1. **/tarifs/** : « Diagnostic Gratuit » et « Déplacement 70 € » en haut, puis les 7 catégories numérotées ; comparer chaque ligne avec le PDF « Tarifs 2026 » (mêmes montants que la grille de novembre 2025) (25 lignes : prestation, prix, condition). Aucun montant arrondi, aucune mention HT/TTC. Sur mobile (360–390 px), pas de défilement horizontal.
 2. Chaque catégorie : le titre ouvre la page du service, « Prendre rendez-vous » ouvre /rendez-vous/ à l'étape 2 du bon service, « Durée : 1 h » est affiché.
 3. Accueil (bloc « Tarifs »), une page service (bloc « Nos tarifs ») et une ancienne page de prix (ex. /prix-traitement-punaise-de-lit/, /tarif-desinsectisation-cafard-2026/) : seuls les montants de la grille apparaissent, y compris dans les FAQ.
 4. **/rendez-vous/** : choisir chacune des 8 options → « 1 h » au récapitulatif, l'agenda Cal.com du bon service s'affiche ; le bouton Retour du navigateur revient à l'étape 1.
