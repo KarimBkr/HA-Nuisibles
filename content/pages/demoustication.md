@@ -1,6 +1,6 @@
 ---
 slug: "demoustication"
-title: "Démoustication : éliminez moustiques & larves – Maison & jardin"
+title: "Démoustication à Lyon et Villeurbanne : maison et jardin"
 description: "Démoustication : éliminez durablement moustiques adultes et larves avec HA Nuisibles. Intervention pour votre maison et démoustication jardin"
 h1: "Démoustication à Lyon et Villeurbanne"
 kind: "service"

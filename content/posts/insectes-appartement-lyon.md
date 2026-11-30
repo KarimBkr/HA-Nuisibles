@@ -1,6 +1,6 @@
 ---
 slug: "insectes-appartement-lyon"
-title: "Insectes Lyon : blattes, fourmis, punaises – Solutions & conseils"
+title: "Insectes en appartement à Lyon : blattes, fourmis, punaises"
 description: "Blattes, fourmis, punaises de lit : comment s’en débarrasser à Lyon ? Causes, solutions concrètes et conseils adaptés !"
 h1: "Insectes en appartement à Lyon"
 kind: "post"

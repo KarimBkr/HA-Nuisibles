@@ -6,7 +6,8 @@
     "cases": [
       { "place": "Lyon 7e, Jean-Macé", "title": "Rats dans un restaurant", "text": "Appel à 14h, intervention à 17h : 4 points d'entrée identifiés, nid dans les conduits, pièges, appâts et colmatage. Zéro rat après 2 semaines." },
       { "place": "Vieux Lyon", "title": "Souris dans une épicerie fine", "text": "Intervention le jour même : 6 points d'entrée, nids dans les stocks, colmatage complet puis contrôles mensuels pendant 3 mois." },
-      { "place": "Villeurbanne", "title": "Rats dans les combles d'une maison ancienne", "text": "Visite le lendemain : 3 points d'entrée, nid dans l'isolation, colmatage et grilles de ventilation. Plus aucun bruit après 3 semaines." }
+      { "place": "Villeurbanne", "title": "Rats dans les combles d'une maison ancienne", "text": "Visite le lendemain : 3 points d'entrée, nid dans l'isolation, colmatage et grilles de ventilation. Plus aucun bruit après 3 semaines." },
+      { "place": "Lyon 4e, Croix-Rousse", "title": "Dératisation de caves humides", "text": "Traçage des circulations, postes d’appâtage sécurisés, pièges mécaniques et prévention longue durée (brosses, grilles, joints)." }
     ]
   },
   "deratisation-villeurbanne": {
@@ -15,7 +16,8 @@
     "cases": [
       { "place": "Gratte-Ciel", "title": "Rat dans la réserve d'une brasserie", "text": "Appel le matin, équipe sur place le jour même : accès par les canalisations arrière, 6 boîtes appâts, obturation et désinfection localisée. Le restaurant est resté ouvert." },
       { "place": "Rue Flachet", "title": "Souris dans les cloisons d'un appartement", "text": "Bruits la nuit et excréments derrière le frigo : diagnostic sous 24h, boîtes sécurisées et conseils contre la récidive. Plus aucun bruit depuis." },
-      { "place": "Cusset", "title": "Rats dans les caves d'un immeuble", "text": "Intervention rapide dans les caves, suivi et conseils pour éviter que cela recommence (témoignage de Thierry B.)." }
+      { "place": "Cusset", "title": "Rats dans les caves d'un immeuble", "text": "Intervention rapide dans les caves, suivi et conseils pour éviter que cela recommence (témoignage de Thierry B.)." },
+      { "place": "Gratte-Ciel", "title": "Souris dans un immeuble ancien", "text": "Diagnostic des points d’entrée, pose de pièges sécurisés, appâts sous boîtiers verrouillés et colmatage des accès. Contrôle à J+14." }
     ]
   },
   "desinsectisation-lyon-2": {

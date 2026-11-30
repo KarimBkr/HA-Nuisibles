@@ -1,6 +1,6 @@
 ---
 slug: "nuisibles-villeurbanne"
-title: "Nuisibles à Villeurbanne : experts certifiés HA Nuisibles"
+title: "Anti-nuisibles à Villeurbanne : experts certifiés"
 description: "Nuisibles à Villeurbanne : traitement des rats, punaises de lit, guêpes, cafards et autres envahisseurs par notre équipe locale certifiée."
 h1: "Anti-nuisibles à Villeurbanne"
 kind: "local"

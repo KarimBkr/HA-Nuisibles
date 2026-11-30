@@ -1,14 +1,14 @@
 ---
 noindex: true
 slug: "deratisation-desinsectisation-venissieux"
-title: "Dératisation Vénissieux (69200) : rats, cafards, punaises"
+title: "Dératisation et désinsectisation à Vénissieux : sous 24h"
 description: "Dératisation et désinsectisation à Vénissieux : rats, souris, cafards, punaises de lit dans les logements, commerces et immeubles. Sous 24h, devis gratuit."
 h1: "Dératisation et désinsectisation à Vénissieux"
 kind: "local"
 city: "venissieux"
 origin: "new"
 image: "/images/cafard-villeurbanne-intervention.webp"
-modified: "2026-11-25"
+modified: "2026-11-30"
 faqTitle: "FAQ — Nuisibles à Vénissieux"
 faq:
   - q: "Intervenez-vous aux Minguettes et dans tout Vénissieux ?"

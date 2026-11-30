@@ -1,13 +1,13 @@
 ---
 slug: "deratisation-desinsectisation-bron"
-title: "Dératisation Bron (69500) : rats, cafards et punaises en 24h"
+title: "Dératisation et désinsectisation à Bron (69500) : sous 24h"
 description: "Dératisation et désinsectisation à Bron : rats, souris, cafards, punaises de lit, guêpes. Équipe certifiée à 4 km, intervention sous 24h, devis gratuit."
 h1: "Dératisation et désinsectisation à Bron"
 kind: "local"
 city: "bron"
 origin: "new"
 image: "/images/intervention-anti-nuisibles-villeurbanne-et-rhone-alpes-100-garanti.webp"
-modified: "2026-11-25"
+modified: "2026-11-30"
 faqTitle: "FAQ — Nuisibles à Bron"
 faq:
   - q: "Intervenez-vous partout à Bron ?"

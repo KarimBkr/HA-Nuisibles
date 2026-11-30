@@ -1,13 +1,13 @@
 ---
 slug: "deratisation-desinsectisation-caluire-et-cuire"
-title: "Dératisation Caluire-et-Cuire : rats, guêpes, insectes en 24h"
+title: "Dératisation et désinsectisation à Caluire-et-Cuire (69300)"
 description: "Dératisation, désinsectisation et nids de guêpes à Caluire-et-Cuire (69300) : maisons, jardins et copropriétés. Technicien certifié sous 24h, devis gratuit."
 h1: "Dératisation et désinsectisation à Caluire-et-Cuire"
 kind: "local"
 city: "caluire"
 origin: "new"
 image: "/images/intervention-nid-de-guepes-a-lyon.webp"
-modified: "2026-11-25"
+modified: "2026-11-30"
 faqTitle: "FAQ — Nuisibles à Caluire-et-Cuire"
 faq:
   - q: "Intervenez-vous dans tous les quartiers de Caluire-et-Cuire ?"
