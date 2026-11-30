@@ -9,6 +9,12 @@ Options -Indexes
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} !^www\.ha-nuisibles\.fr$ [NC]
   RewriteRule ^ https://www.ha-nuisibles.fr%{REQUEST_URI} [L,R=301]
+  # Merged articles (same 301s as vercel.json, J6)
+  RewriteRule ^combien-de-temps-dure-une-deratisation/?$ /combien-temps-dure-deratisation/ [L,R=301]
+  RewriteRule ^comment-savoir-si-on-a-des-punaises-de-lit-les-signes-qui-ne-trompent-pas/?$ /comment-savoir-si-on-a-des-punaises-de-lit/ [L,R=301]
+  RewriteRule ^guide-cafards-blattes-elimination/?$ /guide-cafards-blattes/ [L,R=301]
+  RewriteRule ^meilleur-specialiste-anti-nuisibles-lyon-villeurbanne/?$ /meilleur-specialiste-anti-nuisibles-lyon-guide-2026/ [L,R=301]
+  RewriteRule ^meilleur-deratisueur-villeurbanne-comparatif-avis/?$ /meilleure-deratisation-villeurbanne/ [L,R=301]
   # Old WordPress URLs typed without the trailing slash: /contact -> /contact/
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{1,5}$

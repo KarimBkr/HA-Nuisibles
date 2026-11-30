@@ -104,6 +104,7 @@ export default function Guarantees() {
         current="/garanties/"
         more={[
           { href: "/tarifs/", label: "Nos tarifs, garantie comprise" },
+          { href: "/service-anti-nuisibles-garanti/", label: "Service anti-nuisibles garanti : si ça revient, on revient" },
           { href: "/rendez-vous/", label: "Réserver une intervention" },
         ]}
       />

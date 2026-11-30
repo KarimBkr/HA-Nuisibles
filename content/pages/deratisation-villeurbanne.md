@@ -197,4 +197,6 @@ Entreprise locale, nous connaissons les particularités de chaque quartier de Vi
 
 Avant de choisir, comparez les avis et les tarifs des entreprises locales sur notre page [meilleure dératisation à Villeurbanne](/meilleure-deratisation-villeurbanne/).
 
+**À lire aussi :** [Rats à Villeurbanne : dératisation et intervention sous 24h](/rats-villeurbanne-deratisation-intervention-24h/)
+
 Pour en savoir plus sur la ville, consultez le site officiel : [www.villeurbanne.fr](https://www.villeurbanne.fr/)

@@ -18,6 +18,7 @@ Invisibles le jour et actives la nuit, elles se faufilent dans les moindres reco
 
 - [Nos interventions contre les punaises de lit](/punaise-de-lit-a-villeurbanne/)
 - [Les tarifs appliqués pour le traitement des punaises de lit](/prix-traitement-punaise-de-lit/)
+- [Traitement punaise de lit : méthodes thermiques et chimiques](/traitement-punaise-de-lit/)
 
 ![a quoi ressemble une punaise de lit ?](/images/punaise-de-lit-symptome.webp)
 

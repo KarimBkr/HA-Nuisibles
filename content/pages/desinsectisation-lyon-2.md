@@ -133,6 +133,6 @@ Entreprise recommandée sur Google : **HA Nuisibles Lyon**.
 - **Horaires :** lundi – samedi 9h – 18h, dimanche urgences uniquement (majoration de 50 %)
 - Devis gratuit, intervention rapide
 
-[Intervention à Lyon](https://hanuisibles.fr) · [Voir désinsectisation Villeurbanne](/desinsectisation-villeurbanne/)
+[Intervention à Lyon](https://hanuisibles.fr) · [Voir désinsectisation Villeurbanne](/desinsectisation-villeurbanne/) · [Araignées dans la maison : comment les éloigner](/pourquoi-araignees-chez-moi-comment-les-eloigner/)
 
 **Besoin d'une désinsectisation à Lyon ?** Ne laissez pas les nuisibles s'installer. [Contactez HA Nuisibles](/contact/#mon-devis) pour un traitement professionnel, rapide et garanti.

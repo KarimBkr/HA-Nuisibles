@@ -12,5 +12,5 @@ export NEXT_TELEMETRY_DISABLED=1
 npx next build --webpack
 grep -rqF "$KEY" out/_next/static || { echo "deliver: the key is not in the built JS" >&2; exit 1; }
 test -f out/.htaccess || { echo "deliver: out/.htaccess missing" >&2; exit 1; }
-rm -rf deliverable && cp -R out deliverable
+rm -rf deliverable && cp -R out deliverable && cp vercel.json deliverable/ # 301s when deliverable/ alone is deployed on Vercel
 echo "deliver: deliverable/ ready ($(find deliverable -name index.html | wc -l | tr -d ' ') pages)"

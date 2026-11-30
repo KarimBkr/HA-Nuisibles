@@ -50,7 +50,7 @@ Souris seulement ? Voir notre page [désourisation à Lyon et Villeurbanne](/des
 - **Zone :** tous les arrondissements de Lyon et les communes voisines
 - **Sécurité :** traitements certifiés, enfants et animaux protégés
 
-🚨 **Urgence dératisation ?** Appelez le [07 64 46 46 91](tel:+33764464691) : du lundi au samedi de 9h à 18h, le dimanche pour les urgences (+50 %).
+🚨 **Urgence dératisation ?** Appelez le [07 64 46 46 91](tel:+33764464691) : du lundi au samedi de 9h à 18h, le dimanche pour les urgences (+50 %). Voir aussi notre page [urgence nuisibles à Lyon](/urgence-nuisibles-lyon-intervention-rapide/).
 
 ## Signes d'une infestation de rats ou souris à Lyon
 

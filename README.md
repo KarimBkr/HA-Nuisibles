@@ -96,6 +96,29 @@ Le site est en ligne sur `https://www.ha-nuisibles.fr`. À faire une fois, dans 
 5. **Fiche Google Business Profile** : même nom, adresse, téléphone que le site ; lien du site avec `?utm_source=google&utm_medium=gbp` (voir plus haut).
 6. **Ancien domaine `hanuisibles.fr`** (si le client y a accès) : redirection 301 de chaque page vers le même chemin sur `https://www.ha-nuisibles.fr` (règle `.htaccess` : `RewriteRule ^(.*)$ https://www.ha-nuisibles.fr/$1 [R=301,L]`), puis « Changement d'adresse » dans la Search Console de l'ancienne propriété.
 
+### Redirections 301 (articles fusionnés, novembre 2026)
+
+Cinq articles en double ont été fusionnés dans la page conservée. Les anciennes adresses redirigent en 301 (`vercel.json` sur Vercel, `.htaccess` sur un hébergement Apache), avec et sans `/` final :
+
+| Ancienne URL | Nouvelle URL |
+|---|---|
+| `/combien-de-temps-dure-une-deratisation/` | `/combien-temps-dure-deratisation/` |
+| `/comment-savoir-si-on-a-des-punaises-de-lit-les-signes-qui-ne-trompent-pas/` | `/comment-savoir-si-on-a-des-punaises-de-lit/` |
+| `/guide-cafards-blattes-elimination/` | `/guide-cafards-blattes/` |
+| `/meilleur-specialiste-anti-nuisibles-lyon-villeurbanne/` | `/meilleur-specialiste-anti-nuisibles-lyon-guide-2026/` |
+| `/meilleur-deratisueur-villeurbanne-comparatif-avis/` | `/meilleure-deratisation-villeurbanne/` |
+
+Ne pas réutiliser une ancienne URL pour une nouvelle page. Les pages de catégorie, les pages 2 à 5 des listes d'articles et les pages de Vénissieux, Vaulx-en-Velin et Décines-Charpieu sont en `noindex` et hors du sitemap (elles restent accessibles aux visiteurs).
+
+**Search Console après ce déploiement** (à faire une fois) :
+
+1. Sitemaps → soumettre à nouveau `https://www.ha-nuisibles.fr/sitemap.xml` (il ne contient plus les URL redirigées ni les pages en `noindex`).
+2. Inspection d'URL → tester chaque ancienne URL du tableau : le résultat doit être « Page avec redirection » vers la nouvelle.
+3. Inspection d'URL → « Demander l'indexation » des 5 nouvelles URL du tableau, puis de `/meilleure-deratisation-villeurbanne/`, `/deratisation-villeurbanne/`, `/nuisibles/`, `/professionnels/` (quelques-unes par jour).
+4. Pages → motifs « Page en double sans URL canonique sélectionnée par l'utilisateur » et « Explorée, actuellement non indexée » : ouvrir le motif puis « Valider la correction ».
+5. Pages → « Exclue par la balise noindex » et « Page avec redirection » : normal pour les pages ci-dessus, rien à faire.
+6. Après 2 à 4 semaines : le nombre de pages indexées doit monter et les anciennes URL disparaître des résultats.
+
 **Après 2 à 4 semaines, dans « Performances »** (Search Console, 28 derniers jours, onglet Requêtes puis Pages) :
 - **Impressions** qui montent sur les requêtes « métier + ville » (dératisation Lyon, punaises de lit Villeurbanne…) : Google a compris les pages. Les clics viennent ensuite.
 - **Position moyenne** entre 8 et 20 sur une requête : la page est proche de la première page ; c'est là qu'un avis, un cas réel ou une photo de plus aide le plus.

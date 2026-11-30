@@ -16,6 +16,25 @@ test("deliverable: Apache config and the real form key", () => {
   expect(js).not.toContain("check-placeholder-key");
 });
 
+test("deliverable: sitemap clean and every 301 resolves (vercel.json and .htaccess)", () => {
+  const sitemap = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
+  const locs = [...sitemap.matchAll(/<loc>https:\/\/www\.ha-nuisibles\.fr([^<]*)<\/loc>/g)].map((m) => m[1]);
+  expect(locs.length).toBeGreaterThan(50);
+  expect(locs.filter((u) => /\/category\/|\/page\/\d+/.test(u))).toEqual([]);
+  const htaccess = fs.readFileSync(path.join(ROOT, ".htaccess"), "utf8");
+  const redirects: { source: string; destination: string; permanent: boolean }[] =
+    JSON.parse(fs.readFileSync(path.resolve(__dirname, "../../vercel.json"), "utf8")).redirects;
+  expect(redirects.length).toBe(10);
+  for (const r of redirects) {
+    expect(r.permanent).toBe(true);
+    expect(fs.existsSync(path.join(ROOT, r.destination, "index.html"))).toBe(true);
+    expect(fs.existsSync(path.join(ROOT, r.source, "index.html"))).toBe(false);
+    expect(locs).not.toContain(r.source.replace(/\/?$/, "/"));
+    const slug = r.source.replace(/^\/|\/$/g, "");
+    expect(htaccess).toContain(`RewriteRule ^${slug}/?$ ${r.destination} [L,R=301]`);
+  }
+});
+
 for (const [url, h1] of [
   ["/", /Dératisation et désinsectisation à Lyon/],
   ["/deratisation-lyon-2/", /Dératisation à Lyon/],

@@ -26,7 +26,7 @@ Nous traitons tous types de nuisibles, avec des méthodes professionnelles et s�
 
 Inspection complète, recherche et blocage des accès, traitements efficaces contre rats, souris et loirs.
 
-[➜ Découvrir la dératisation à Villeurbanne](/deratisation-villeurbanne)
+[➜ Découvrir la dératisation à Villeurbanne](/deratisation-villeurbanne/)
 
 ### Désinsectisation
 
@@ -37,7 +37,7 @@ Traitements ciblés contre :
 - guêpes et frelons ;
 - fourmis, moustiques…
 
-[➜ Voir nos solutions anti-insectes à Villeurbanne](/desinsectisation-villeurbanne)
+[➜ Voir nos solutions anti-insectes à Villeurbanne](/desinsectisation-villeurbanne/)
 
 ### Dépigeonnage
 

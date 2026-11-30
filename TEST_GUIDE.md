@@ -47,7 +47,7 @@ Sur Cal.com (compte `ha-nuisibles`, relié à Google Agenda) : un type de rendez
 
 1. **Nouvelles pages** : `/nuisibles/` et ses 9 fiches (rats-souris, cafards-blattes, punaises-de-lit, guepes-frelons, pigeons, moustiques, fourmis, chenilles-processionnaires, mouches) ; `/professionnels/` et ses 4 pages (restaurants, hotels, commerces-bureaux, syndics-coproprietes-collectivites) ; `/a-propos/`, `/garanties/`, `/avis/`. Pour chacune : un seul grand titre, des faits exacts (prix de la grille, garanties de l'ancien site, Certibiocide), aucun chiffre ni label inventé.
 2. **Pages locales** (Lyon et Villeurbanne, ex. `/deratisation-villeurbanne/`, `/nid-guepes-frelons-lyon/`) : titre « métier à ville », réponse directe avec le prix de départ, délai « sous 24h », cas d'intervention réels (ou « aucun cas publié »), quartiers, 4 questions propres à la ville, bouton « Prendre rendez-vous » qui ouvre le bon service, liens vers le service, les tarifs et l'autre ville.
-3. **Zones** (`/zones-d-intervention/`) : tableau villes × services ; les autres villes (Bron, Caluire, Vénissieux, Grenoble, Annecy…) sont citées sans page propre, en attendant de vrais cas d'intervention.
+3. **Zones** (`/zones-d-intervention/`) : tableau villes × services ; Bron et Caluire-et-Cuire ont une page indexée (cas réels de l'ancien site) ; Vénissieux, Vaulx-en-Velin et Décines-Charpieu ont une page en `noindex`, hors du sitemap, en attendant de vrais cas ; les villes éloignées (Grenoble, Annecy…) sont citées sans page propre.
 4. **Nom, adresse, téléphone** identiques dans le pied de page, `/contact/`, `/a-propos/` : HA Nuisibles, 127 cours Tolstoï, Villeurbanne, 07 64 46 46 91. Les liens d'appel composent bien ce numéro.
 5. **Devis** : la question facultative « Comment nous avez-vous connus ? » apparaît après le message et sa réponse figure dans l'e-mail reçu.
 6. **Données structurées** : passer l'accueil, une page locale, une fiche nuisible et un article dans https://search.google.com/test/rich-results (entreprise, service, FAQ, fil d'Ariane, article) ; aucune note ni avis balisés, c'est voulu.
@@ -55,7 +55,8 @@ Sur Cal.com (compte `ha-nuisibles`, relié à Google Agenda) : un type de rendez
 8. **Maillage** : chaque page de service et chaque page de ville affiche, dans « Aussi à… » ou « Nos interventions à… », un lien « À lire : … » vers un article (un article différent selon la ville) ; chaque article renvoie vers son service et une page de ville. Les ancres varient (pas toujours le même texte).
 9. **Prix balisés** : dans le test des résultats enrichis, l'offre « Service » d'une page montre le prix de départ de la grille (`/tarifs/`), en euros.
 10. **Suivi** : la liste de contrôle Search Console, Bing, demandes d'indexation et lecture de « Performances » est dans le README (section « Google Search Console et Bing »).
-11. **Rapport automatique** : `.athanor/.verif/seo-audit.txt` (après `bash .athanor/check.sh`) liste les erreurs, les avertissements et les pages proches sur une même requête.
+11. **Redirections 301** (après déploiement) : ouvrir chaque ancienne URL du tableau du README (section « Redirections 301 »), avec et sans `/` final : elle doit arriver sur la nouvelle URL. `/sitemap.xml` ne contient ni `/category/`, ni `/page/2/` à `/page/5/`, ni ancienne URL. Puis suivre les étapes « Search Console après ce déploiement » du README.
+12. **Rapport automatique** : `.athanor/.verif/seo-audit.txt` (après `bash .athanor/check.sh`) liste les erreurs, les avertissements et les pages proches sur une même requête.
 
 ## Tests automatiques
 
