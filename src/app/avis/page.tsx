@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/config/site";
+import reviews from "../../../content/reviews.json";
 import PageHero from "@/components/PageHero";
 import CtaBand from "@/components/CtaBand";
 import Reviews from "@/components/Reviews";
@@ -11,7 +12,7 @@ import { Bullets, SEC, TrustLinks } from "@/components/Trust";
 export const metadata: Metadata = pageMetadata({
   title: "Avis clients HA Nuisibles : dératisation et désinsectisation",
   description:
-    "Avis clients de HA Nuisibles à Lyon et Villeurbanne : punaises de lit, cafards, souris. Des avis réels publiés en texte intégral, 42 avis sur notre fiche Google.",
+    `Avis clients de HA Nuisibles à Lyon et Villeurbanne : punaises de lit, cafards, souris. Des avis réels publiés en texte intégral, ${reviews.rating.count}.`,
   path: "/avis/",
 });
 

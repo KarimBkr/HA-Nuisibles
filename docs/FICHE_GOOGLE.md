@@ -3,8 +3,12 @@
 Tous les faits viennent de la grille « Tarifs 2026 » et de l'ancien site. Rien n'est inventé : n'ajouter une commune, un prix ou une promesse que si le client la confirme.
 
 ## À vérifier dans la fiche
-- **Nom** : le vrai nom de l'entreprise, sans mot-clé ajouté (Google peut suspendre une fiche sinon).
-- **Catégorie principale** : « Service de lutte contre les nuisibles » (ou l'intitulé le plus proche de la liste de Google), puis les catégories secondaires pertinentes.
+- **Nom** : le vrai nom de l'entreprise, sans mot-clé ajouté (Google peut suspendre une fiche sinon). Relevé du 30/11 : changement « HA Nuisibles 3D » vers « HA Nuisibles » en attente ; le même nom doit figurer sur le site, la facture et les annuaires.
+- **Catégorie principale** : relevée « Service d'extermination des nuisibles » (secondaire : « Service d'assainissement ») ; garder, ajouter d'autres secondaires seulement si elles existent dans la liste de Google.
+- **Services à retirer sauf confirmation du client** : termites, inspection des termites, détection canine (absents de la grille 2026). **À ajouter** : dépigeonnage, désinfection.
+- **Prix** : ne pas afficher « À partir de 3 € » (se lit comme un prix total) ; écrire « 3 €/m² » ou reprendre la grille 2026 sans arrondir.
+- **Deuxième numéro (06 32 23 91 41)** : à confirmer avec le client ; le même numéro doit apparaître sur la fiche et sur le site.
+- **Horaires** : relevés sur la fiche lun-ven 8h-20h, sam 9h-20h, dim 9h-18h, contre lun-sam 9h-18h sur le site : le client choisit, puis tout est aligné.
 - **Adresse** : 127 cours Tolstoï, 69100 Villeurbanne. **Téléphone** : 07 64 46 46 91.
 - **Horaires** : lundi au samedi 9h à 18h ; dimanche : urgences (majoration de 50 %).
 - **Site web** : `https://www.ha-nuisibles.fr/?utm_source=google&utm_medium=gbp`

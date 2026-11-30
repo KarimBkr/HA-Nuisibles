@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { preload } from "react-dom";
 import media from "../../content/media.json";
+import reviews from "../../content/reviews.json";
 import { hero } from "@/config/home";
 import { getEntry, renderMarkdown } from "@/lib/content";
 import { entryMetadata } from "@/lib/seo";
@@ -9,7 +10,8 @@ import { ClosingBlock, Hero, HomeReviews, Method, PricePreview, Services, Urgenc
 
 export function generateMetadata(): Metadata {
   const home = getEntry("")!;
-  return entryMetadata(home);
+  // « {avis} » in the description is the review count of content/reviews.json: one number to update, never hard-coded.
+  return entryMetadata({ ...home, description: home.description.replace("{avis}", reviews.rating.count) });
 }
 
 const HOME_FAQ = 4; // the other questions live on the service pages (client)
