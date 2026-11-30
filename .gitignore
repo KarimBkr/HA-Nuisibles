@@ -9,3 +9,5 @@ next-env.d.ts
 .DS_Store
 /.cache/
 deliverable/
+# Chat attachments (client PDFs with IBAN/SIRET, screenshots): never push them.
+.athanor/attachments/chat/

@@ -3,7 +3,7 @@ import { fromPrice, serviceRows, TARIFFS } from "@/config/tariffs";
 import { alignPrices, allEntries } from "@/lib/content";
 import { SERVICES } from "@/config/services";
 
-// Every row of the client PDF « Tarifs Novembre 2025 », in order: category | label | treatment | price | condition.
+// Every row of the client PDF « Tarifs 2026 » (same amounts as the November 2025 grid), in order: category | label | treatment | price | condition.
 const EXPECTED = [
   "Diagnostic | Diagnostic |  | Gratuit | ",
   "Punaises de lit | Punaises de lit | Nébulisation / Pulvérisation | 3 €/m² | ",

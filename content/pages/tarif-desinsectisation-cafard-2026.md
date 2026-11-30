@@ -39,12 +39,11 @@ Combien coûte une désinsectisation anti-cafard à Lyon en 2026 ? Méthodes, pr
 - **24h :** intervention sous 24h
 - **100% :** devis gratuit et sans engagement
 - **+500 :** interventions réalisées à Lyon
-- **4.9⭐ :** note moyenne clients
 - **Certifié Certibiocide**, avec garantie de résultat
 
 ## Prix désinsectisation cafard : quels sont les tarifs 2026 ?
 
-Tarifs novembre 2025.
+Tarifs 2026.
 
 | Logement | Surface | Prix TTC | Prestation |
 | --- | --- | --- | --- |

@@ -114,7 +114,8 @@ describe.skipIf(!fs.existsSync(OLD))("text rework", () => {
     "depigeonnage-tarif", "guide-cafards-blattes", "peut-on-laisser-un-nid-de-guepes"]) RECONCILED_HOURS.add(`${s}: lost 3`);
   for (const d of ["depigeonnage: lost 48", "depigeonnage: added 24", "deratisation-lyon-2: added 18", "deratisation-lyon-2: added 50",
     "deratisation-villeurbanne: lost 2"]) RECONCILED_HOURS.add(d);
-  // Price lists aligned on the official grid « Tarifs novembre 2025 » (M60, .athanor/docs/TARIFFS_AUDIT.md).
+  // Price lists aligned on the official grid « Tarifs 2026 » (M60, .athanor/docs/TARIFFS_AUDIT.md; same amounts as « novembre 2025 »).
+  // 2026-11-30: the old « 4,9 » average rating of tarif-desinsectisation-cafard-2026 is removed (no average rating until the client gives one).
   // M82 merges: numbers that come from the merged (removed) article, see content/archive/posts/guide-cafards-blattes-elimination.md and meilleur-deratisueur-…
   for (const d of ["15", "90", "12", "16", "20", "25", "35", "30"]) RECONCILED_HOURS.add(`guide-cafards-blattes: added ${d}`);
   for (const d of ["8", "22", "40", "0,4"]) RECONCILED_HOURS.add(`meilleure-deratisation-villeurbanne: added ${d}`);
@@ -123,7 +124,7 @@ describe.skipIf(!fs.existsSync(OLD))("text rework", () => {
   for (const [slug, lost, added] of [
     ["deratisation-villeurbanne", "195 180", ""], ["destruction-nid-guepes-frelons", "", "70"], ["nid-guepes-frelons-lyon", "", "70"],
     ["prix-deratisation", "120 350", ""], ["prix-traitement-punaise-de-lit", "8 25 35 660", ""], ["punaise-de-lit-a-villeurbanne", "190", ""],
-    ["tarif-desinsectisation-cafard-2026", "180 40", "2025"], ["tarif-desinsectisation-lyon", "50 170 129", "110 80 90 150"],
+    ["tarif-desinsectisation-cafard-2026", "180 40 4,9", "2025"], ["tarif-desinsectisation-lyon", "50 170 129", "110 80 90 150"],
     ["tarif-societe-de-desinfection", "500 100 10", ""], ["avis-eradication-nuisibles-deratisation-lyon", "180 120 350", "20 70"],
     ["insectes-appartement-lyon", "130", "110 150 70"], ["meilleure-deratisation-villeurbanne", "150 350 250", "20 10 70"],
     ["rats-combles-elimination-infestation-reelle", "450", "70"],

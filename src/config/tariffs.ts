@@ -1,7 +1,7 @@
 import type { ServiceKey } from "@/config/services";
 
-// Official tariff grid « Tarifs HA nuisibles 3D — Novembre 2025 » (client PDF, request of 2026-11-15).
-// Copied exactly, in the PDF's order: never round, rephrase or add an amount here.
+// Official tariff grid « Tarifs 2026 — HA nuisibles 3D » (client PDF received 2026-11-30). Every amount is identical to the
+// November 2025 grid it replaces: only the edition label changed. Copied exactly, in the PDF's order: never round, rephrase or add an amount here.
 
 export type TariffRow = {
   label: string; // pest or service
@@ -16,7 +16,7 @@ export type TariffCategory = {
   rows: TariffRow[];
 };
 
-export const TARIFFS_EDITION = "Tarifs novembre 2025";
+export const TARIFFS_EDITION = "Tarifs 2026";
 
 const SPRAY = "Nébulisation / Pulvérisation";
 const PER_M2 = "3 €/m²";
