@@ -2,11 +2,11 @@
 slug: "depigeonnage-tarif"
 title: "Dépigeonnage : tarifs et prix d’une intervention"
 description: "Dépigeonnage tarif : sur devis à partir de 600 € + nacelle, déplacement 70 €. Pics, filets, cage de relevage, évaluation gratuite sur place."
-h1: "dépigeonnage tarif"
+h1: "Dépigeonnage : tarif et prix"
 kind: "price"
 service: "depigeonnage"
 image: "/images/depigeonnage-lyon-villeurbanne.webp"
-modified: "2025-03-11"
+modified: "2026-12-01"
 faqTitle: "FAQ – Tarif du dépigeonnage"
 faq:
   - q: "Combien coûte un dépigeonnage ?"

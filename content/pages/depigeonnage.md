@@ -1,12 +1,12 @@
 ---
 slug: "depigeonnage"
 title: "Dépigeonnage à Lyon et Villeurbanne : stop aux fientes"
-description: "Dépigeonnage Villeurbanne : éloignez durablement les pigeons de vos balcons, façades et toitures grâce à HA Nuisibles. Intervention efficace."
-h1: "Dépigeonnage"
+description: "Dépigeonnage à Lyon et Villeurbanne : pics, filets, cage de relevage sur balcons, façades et toitures. Devis gratuit, dès 600 € + nacelle."
+h1: "Dépigeonnage à Lyon et Villeurbanne"
 kind: "service"
 service: "depigeonnage"
 image: "/images/depigeonnage-lyon-villeurbanne.webp"
-modified: "2025-05-13"
+modified: "2026-12-01"
 faqTitle: "FAQ sur le dépigeonnage"
 faq:
   - q: "Les pigeons reviennent-ils après l’intervention ?"
