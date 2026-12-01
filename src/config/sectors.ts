@@ -176,7 +176,7 @@ export const SECTOR_PAGES: SectorPage[] = [
     name: "Syndics, copropriétés et collectivités",
     service: "deratisation",
     tariffs: ["Rats et souris", "Blattes / Cafards", "Pigeons", "Guêpes et frelons"],
-    title: "Dératisation syndic copropriété : caves, parties communes",
+    title: "Dératisation syndic, copropriété et collectivités à Lyon",
     description:
       "Dératisation pour syndics de copropriété et collectivités à Lyon et Villeurbanne : diagnostic des parties communes, postes sécurisés, rapport par logement.",
     h1: "Dératisation pour syndic de copropriété et collectivités",

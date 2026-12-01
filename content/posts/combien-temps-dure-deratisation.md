@@ -1,12 +1,12 @@
 ---
 slug: "combien-temps-dure-deratisation"
-title: "Combien de temps dure une dératisation ? Guide complet 2026"
-description: "Combien de temps dure une dératisation ? 3-21 jours selon l'infestation. Découvrez les facteurs et techniques qui influencent la durée d'éradication."
+title: "Combien de temps dure une dératisation ? Durée et étapes"
+description: "Combien de temps dure une dératisation ? De 3 à 21 jours selon l'infestation. Facteurs de durée, méthodes et suivi expliqués par HA Nuisibles à Lyon."
 h1: "Combien de temps dure une dératisation ?"
 kind: "post"
 image: "/images/deratiseur-villeurbanne.webp"
 date: "2026-03-17"
-modified: "2026-02-11"
+modified: "2026-12-01"
 category: "uncategorized"
 faqTitle: "Questions fréquentes sur la durée d’une dératisation"
 faq:

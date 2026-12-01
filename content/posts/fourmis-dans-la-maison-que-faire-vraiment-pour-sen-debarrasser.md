@@ -1,12 +1,12 @@
 ---
 slug: "fourmis-dans-la-maison-que-faire-vraiment-pour-sen-debarrasser"
-title: "Fourmis chez vous ? Faites ça et vous ne les reverrez plus jamais"
+title: "Fourmis dans la maison : que faire pour les éliminer ?"
 description: "Envahi par les fourmis dans votre maison ? Découvrez comment les éliminer naturellement et durablement avec HA Nuisibles !"
 h1: "Fourmis dans la maison : que faire ?"
 kind: "post"
 image: "/images/fourmis-dans-la-maison-que-faire.webp"
 date: "2025-05-16"
-modified: "2025-05-05"
+modified: "2026-12-01"
 category: "conseils-nuisibles"
 faqTitle: "FAQ – Réponses claires aux questions les plus posées sur les fourmis dans la maison"
 faq:

@@ -1,12 +1,12 @@
 ---
 slug: "tarif-destruction-nid-de-guepes"
-title: "Tarif destruction nid de guêpes : prix et intervention"
-description: "Tarif destruction nid de guêpes : 110 €, frelons 130 €, + déplacement 70 €. Intervention rapide et sécurisée, enlèvement du nid si possible."
-h1: "Destruction nid de guêpes"
+title: "Tarif destruction nid de guêpes : 110 €, frelons 130 €"
+description: "Tarif destruction nid de guêpes : 110 €, nid de frelons 130 €, déplacement 70 € en plus. Intervention sous 24h à Lyon et Villeurbanne, prix clairs."
+h1: "Destruction de nid de guêpes : tarif et prix"
 kind: "price"
 service: "guepes-frelons"
 image: "/images/nid-de-guepes.webp"
-modified: "2025-10-08"
+modified: "2026-12-01"
 faqTitle: "FAQ – Tarifs intervention nids"
 faq:
   - q: "Quel est le prix pour une intervention sur un nid de guêpes ?"

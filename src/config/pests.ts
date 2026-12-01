@@ -159,7 +159,7 @@ export const PEST_PAGES: PestPage[] = [
     name: "Punaises de lit",
     service: "punaises-de-lit",
     tariff: "Punaises de lit",
-    title: "Punaises de lit à Lyon : diagnostic, méthodes et garantie",
+    title: "Punaises de lit : traitement professionnel à Lyon",
     description:
       "Piqûres au réveil, points noirs sur le matelas ? Traitement des punaises de lit à Lyon et Villeurbanne : vapeur, chimique raisonné, froid, garantie écrite.",
     h1: "Punaises de lit : traitement professionnel, méthodes et garantie",
