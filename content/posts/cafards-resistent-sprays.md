@@ -1,6 +1,6 @@
 ---
 slug: "cafards-resistent-sprays"
-title: "Pourquoi les cafards résistent aux sprays du commerce"
+title: "Cafards : pourquoi ils résistent aux sprays du commerce"
 description: "Pourquoi les cafards résistent aux sprays du commerce ? Découvrez les raisons scientifiques et pratiques qui expliquent cette résistance"
 h1: "Pourquoi les cafards résistent aux sprays"
 kind: "post"
